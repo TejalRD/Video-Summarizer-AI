@@ -1,0 +1,43 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Audio files (if not needed)
+audio.mp3
+
+# Generated audio/video files
+*.mp3
+*.mp4
+*.wav
+*.m4a
+youtube_audio.*
+
+# Hugging Face / model cache
+.cache/
+models/
+
+# Environment variables
+.env
